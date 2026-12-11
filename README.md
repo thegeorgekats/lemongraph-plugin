@@ -15,7 +15,7 @@ You need a Lemongraph account. Sign in happens in your browser; the plugin ships
 ## OpenClaw
 
 ```bash
-openclaw plugins install clawhub:lemongraph
+openclaw skills install lemongraph
 openclaw mcp add lemongraph --url https://api.lemongraph.dev/mcp --transport streamable-http --auth oauth
 openclaw mcp login lemongraph
 ```
@@ -27,7 +27,7 @@ hermes plugins install lemongraph
 hermes mcp add lemongraph --url https://api.lemongraph.dev/mcp --auth oauth
 ```
 
-Both hosts can't start a sign in for a server that comes from a plugin yet, so the `mcp add` line saves the same server under your own config, where sign in works. It replaces the plugin's entry of the same name.
+On OpenClaw, ClawHub carries the skill and the `mcp add` line connects the server. On Hermes, the plugin brings both, but Hermes can't start a sign in for a server that comes from a plugin yet, so the `mcp add` line saves the same server under your own config, where sign in works. It replaces the plugin's entry of the same name.
 
 ## Then
 

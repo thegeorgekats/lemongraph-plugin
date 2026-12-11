@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lemongraph",
   "version": "1.0.0",
-  "description": "Your daily plan and the context behind each task, from Lemongraph. Read today's plan, get a task's background, take tasks assigned to you, log progress and close them. Sign in with your Lemongraph account.",
+  "description": "Lemongraph is the meeting point for priorities and agents. Your conversations become prioritized action items with the context attached, ready for any agent instantly.",
   "author": {
     "name": "Lemongraph",
     "url": "https://www.lemongraph.dev"

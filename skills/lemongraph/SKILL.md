@@ -1,6 +1,6 @@
 ---
 name: lemongraph
-description: Use Lemongraph to read the user's daily plan, get context for a selected task, and create, complete, or approve items when requested. Use when the user mentions Lemongraph or asks about tasks they keep there, not for unrelated questions.
+description: Lemongraph is the meeting point for priorities and agents. Your conversations become prioritized action items with the context attached, ready for any agent instantly. Use when the user mentions Lemongraph or asks about tasks they keep there, not for unrelated questions.
 ---
 
 # Work through the day with Lemongraph

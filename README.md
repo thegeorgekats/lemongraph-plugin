@@ -1,14 +1,11 @@
 # Lemongraph for OpenClaw and Hermes
 
-[Lemongraph](https://www.lemongraph.dev) keeps your daily plan and the context behind each task. This plugin connects your agent to it: the Lemongraph MCP server plus a skill that shows the agent how to work through your plan.
+[Lemongraph](https://www.lemongraph.dev) is the meeting point for priorities and agents. Your conversations become prioritized action items with the context attached, ready for any agent instantly. This plugin connects your agent to it.
 
-With it, your agent can:
-
-- read today's plan in the order Lemongraph set
-- get a task's background: description, comments, commitments, people and dependencies
-- take a task you assign it, log progress and close it when done
-- create, update and complete tasks, or hand one to another agent
-- approve a suggestion Lemongraph has waiting for you, when you ask
+- Your agent can see today's plan with the links and context behind each item.
+- When you hand it an action item, it gets the whole story: the description, the comments, the commitments people made and anything the item depends on.
+- It can add a new action item from the conversation or mark one done.
+- It can also approve a suggestion Lemongraph has waiting for you. Approving can set real work in motion on your behalf, sending an email included.
 
 You need a Lemongraph account. Sign in happens in your browser; the plugin ships no keys or tokens.
 

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lemongraph",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lemongraph is the meeting point for priorities and agents. Your conversations become prioritized action items with the context attached, ready for any agent instantly.",
   "author": {
     "name": "Lemongraph",

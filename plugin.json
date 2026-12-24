@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lemongraph",
-  "version": "1.0.1",
-  "description": "Lemongraph is the meeting point for priorities and agents. Your conversations become prioritized action items with the context attached, ready for any agent instantly.",
+  "version": "1.0.2",
+  "description": "Personal task manager and shared context for AI agents. Action items with quotes and people notes.",
   "author": {
     "name": "Lemongraph",
     "url": "https://www.lemongraph.dev"
   },
-  "homepage": "https://www.lemongraph.dev/docs/mcp",
+  "homepage": "https://www.lemongraph.dev/docs/mcp/reference",
   "repository": "https://github.com/thegeorgekats/lemongraph-plugin",
   "license": "MIT",
   "keywords": ["tasks", "daily plan", "productivity", "task context", "mcp"]

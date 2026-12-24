@@ -1,13 +1,15 @@
 # Lemongraph for OpenClaw and Hermes
 
-[Lemongraph](https://www.lemongraph.dev) is the meeting point for priorities and agents. Your conversations become prioritized action items with the context attached, ready for any agent instantly. This plugin connects your agent to it.
+[![Lemongraph MCP connector](https://glama.ai/mcp/connectors/dev.lemongraph/lemongraph/badges/score.svg)](https://glama.ai/mcp/connectors/dev.lemongraph/lemongraph)
 
-- Your agent can see today's plan with the links and context behind each item.
-- When you hand it an action item, it gets the whole story: the description, the comments, the commitments people made and anything the item depends on.
-- It can add a new action item from the conversation or mark one done.
-- It can also approve a suggestion Lemongraph has waiting for you. Approving can set real work in motion on your behalf, sending an email included.
+[Lemongraph](https://www.lemongraph.dev) is a personal task manager and meeting point for priorities and agents. Your conversations become prioritized action items with exact quotes, people notes and updates from other agents attached, ready for any agent over MCP.
 
-You need a Lemongraph account. Sign in happens in your browser; the plugin ships no keys or tokens.
+- Your agent sees what requires focus in Today with links and context behind each action item.
+- When you assign an action item, it gets what needs doing, exact quotes from the conversation, notes on the people involved and updates left by other agents.
+- It can add a new action item, log progress, pass work to another agent or mark an item done.
+- It can also approve a suggestion Lemongraph has waiting for you. Approving can start real work on your behalf, sending an email included.
+
+You need a Lemongraph account. Sign in happens in your browser; the plugin ships no keys or tokens. To test the wire format without signing in, point an MCP client at the read-only demo server: `https://api.lemongraph.dev/mcp/demo` (`today`, `task` and `inbox` on a sample day).
 
 ## OpenClaw
 
@@ -24,23 +26,29 @@ hermes plugins install lemongraph
 hermes mcp add lemongraph --url https://api.lemongraph.dev/mcp --auth oauth
 ```
 
-On OpenClaw, ClawHub carries the skill and the `mcp add` line connects the server. On Hermes, the plugin brings both, but Hermes can't start a sign in for a server that comes from a plugin yet, so the `mcp add` line saves the same server under your own config, where sign in works. It replaces the plugin's entry of the same name.
+On OpenClaw, ClawHub carries the skill and the `mcp add` line connects the server. On Hermes, the plugin brings both, though Hermes cannot start a sign in for a server that comes from a plugin yet, so the `mcp add` line saves the same server under your own config where sign in works. It replaces the plugin entry of the same name.
 
 ## Then
 
-Ask your agent "What should I focus on today in Lemongraph?" To have Lemongraph send it tasks, choose Add agent in Lemongraph and paste the prompt it gives you into your agent's chat.
+Ask your agent "What requires focus today in Lemongraph?" To assign action items from Lemongraph, choose **Add agent** in Settings and paste the setup prompt into your agent's chat.
 
-## What's inside
+## Inside the package
 
-| File                          | What it does                                                    |
-| ----------------------------- | --------------------------------------------------------------- |
-| `plugin.json`                 | Agent Plugins v1 manifest                                       |
-| `mcp.json`                    | Lemongraph MCP server at `https://api.lemongraph.dev/mcp`, Streamable HTTP |
-| `skills/lemongraph/SKILL.md`  | How to read the plan, take a task and report on it              |
+| File                         | What it does                                                               |
+| ---------------------------- | -------------------------------------------------------------------------- |
+| `plugin.json`                | Agent Plugins v1 manifest                                                  |
+| `mcp.json`                   | Lemongraph MCP server at `https://api.lemongraph.dev/mcp`, Streamable HTTP |
+| `skills/lemongraph/SKILL.md` | Everyday rules for reading Today, opening an action item and reporting back |
 
-Every tool call goes to Lemongraph's hosted server, which returns your plan and task context. The tool list comes from that server at runtime. Some tools write: they start, update, complete or assign tasks, and `approve_card` can start work outside Lemongraph, including email. The package has no code, dependencies or telemetry.
+Every tool call goes to Lemongraph's hosted server, which returns Today, action item context and your agent inbox. Tool schemas come from that server at runtime. Some tools write: they claim, update, complete or assign action items and `approve` can start work outside Lemongraph, including email. The package has no code, dependencies or telemetry.
 
-Setup and troubleshooting: https://www.lemongraph.dev/docs/mcp
+## Docs
+
+- Setup guide: https://www.lemongraph.dev/docs/mcp
+- Tool reference and sample JSON responses: https://www.lemongraph.dev/docs/mcp/reference ([Markdown](https://www.lemongraph.dev/mcp.md))
+- OAuth and webhook setup for agents: https://www.lemongraph.dev/agents.md
+- Everyday agent rules: https://www.lemongraph.dev/skill.md
+- Glama directory listing: https://glama.ai/mcp/connectors/dev.lemongraph/lemongraph
 
 ## License
 

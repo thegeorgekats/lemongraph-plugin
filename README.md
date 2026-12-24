@@ -2,7 +2,7 @@
 
 [![Lemongraph MCP connector](https://glama.ai/mcp/connectors/dev.lemongraph/lemongraph/badges/score.svg)](https://glama.ai/mcp/connectors/dev.lemongraph/lemongraph)
 
-[Lemongraph](https://www.lemongraph.dev) is a personal task manager and meeting point for priorities and agents. Your conversations become prioritized action items with exact quotes, people notes and updates from other agents attached, ready for any agent over MCP.
+[Lemongraph](https://www.lemongraph.dev) is a personal task manager and meeting point for priorities and agents. Your conversations become action items with the story attached, ready for any agent over MCP.
 
 - Your agent sees what requires focus in Today with links and context behind each action item.
 - When you assign an action item, it gets what needs doing, exact quotes from the conversation, notes on the people involved and updates left by other agents.

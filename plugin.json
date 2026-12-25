@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lemongraph",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Personal task manager and shared context for AI agents. Action items with quotes and people notes.",
   "author": {
     "name": "Lemongraph",
@@ -10,5 +10,14 @@
   "homepage": "https://www.lemongraph.dev/docs/mcp/reference",
   "repository": "https://github.com/thegeorgekats/lemongraph-plugin",
   "license": "MIT",
-  "keywords": ["tasks", "daily plan", "productivity", "task context", "mcp"]
+  "keywords": ["tasks", "daily plan", "productivity", "task context", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "lemongraph": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
 }

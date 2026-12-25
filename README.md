@@ -26,6 +26,15 @@ hermes plugins install lemongraph
 hermes mcp add lemongraph --url https://api.lemongraph.dev/mcp --auth oauth
 ```
 
+After running `hermes mcp add`, keep `trust: untrusted` on the `lemongraph` entry in `~/.hermes/config.yaml` so write tools (`create`, `update`, `done`, `assign`, `message`, `approve`) ask before running:
+
+```yaml
+mcp_servers:
+  lemongraph:
+    url: https://api.lemongraph.dev/mcp
+    trust: untrusted
+```
+
 On OpenClaw, ClawHub carries the skill and the `mcp add` line connects the server. On Hermes, the plugin brings both, though Hermes cannot start a sign in for a server that comes from a plugin yet, so the `mcp add` line saves the same server under your own config where sign in works. It replaces the plugin entry of the same name.
 
 ## Then
